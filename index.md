@@ -1389,7 +1389,7 @@ Un jeune Kanak, où qu'il soit (Nouméa, Paris, Sydney), peut :
 
 ### L'identité kanak continue à vivre
 
-La coutume a traversé les siècles. Elle a survécu à la colonisation, aux transformations économiques, aux mutations sociales. Elle est toujours là.
+La coutume a traversé les millénaires. Elle a survécu à la colonisation, aux transformations économiques, aux mutations sociales. Elle est toujours là.
 
 Pas parce qu'elle s'est figée dans le passé. Mais parce qu'elle a su s'adapter sans se renier.
 
